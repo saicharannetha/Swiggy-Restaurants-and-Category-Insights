@@ -120,11 +120,6 @@ Standardising category, location, city and restaurant name fields to keep the an
   ---
 <h2><a class="anchor" id="research-questions--key-findings"></a>Research Questions & Key Findings</h2>
 
-Here is a **clean and shorter version** rewritten for **Swiggy restaurant and category insights**, matching the style of your Airbnb section:
-
----
-
-## Research Questions and Key Findings
 
 ### Category Price Differences
 
@@ -162,9 +157,7 @@ The [dashboard](https://app.powerbi.com/view?r=eyJrIjoiNDVjYzE5MjQtMzI1OC00MGMyL
 
 **home**
 
-![zepto_home](https://github.com/saicharannetha/Zepto_Product_Insights-Data_to_Decisions/blob/main/dashboard/zepto_home.png)
-
-Here is the **Swiggy version**, written in the same tone, structure and level of detail as your Zepto description.
+![swiggy_home](https://github.com/saicharannetha/Swiggy-Restaurants-and-Category-Insights/blob/main/Dashboard/swiggy_home.png)
 
 ---
 
@@ -186,7 +179,7 @@ This page focuses on how restaurants perform across major Indian cities and high
 This page builds an overview of how cities differ in restaurant distribution, customer ratings and total revenue contribution.
 It helps identify high-performing cities such as Bengaluru, Hyderabad and Lucknow, while also showing rating behaviour across regions.
 
-![Customer Engagement & Category Analysis](https://github.com/saicharannetha/Zepto_Product_Insights-Data_to_Decisions/blob/main/dashboard/zepto_page1.png)
+![Restaurant Performance & City Insights](https://github.com/saicharannetha/Swiggy-Restaurants-and-Category-Insights/blob/main/Dashboard/swiggy_page1.png)
 
 ---
 
@@ -208,7 +201,7 @@ This page shifts focus from restaurants to food categories to understand custome
 This page offers a deeper understanding of pricing patterns across different categories like Recommended, Snacks, Sweets and Burgers.
 It highlights which categories attract the highest revenue, how delivery time affects ratings and which cities prefer specific food categories.
 
-![Pricing, Discounts & Category Performance](https://github.com/saicharannetha/Zepto_Product_Insights-Data_to_Decisions/blob/main/dashboard/zepto_page2.png)
+![Category Insights & Pricing Behaviour](https://github.com/saicharannetha/Swiggy-Restaurants-and-Category-Insights/blob/main/Dashboard/swiggy_page2.png)
 
 
 ---
